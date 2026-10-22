@@ -1,0 +1,45 @@
+# ~/.config/ghostty/config
+
+# ── Font ──────────────────────────────────────────────
+font-family = "JetBrains Mono"
+font-size = 14
+# Ghostty bundles JetBrains Mono *and* Nerd Font glyphs, so icons in
+# tmux/Neovim/Starship render with zero extra font installs.
+# Ligatures off for predictable code editing — delete this line to enable them.
+font-feature = -calt
+
+# ── Theme (run `ghostty +list-themes` to browse) ──────
+# Auto-switches with macOS light/dark mode.
+theme = "dark:Catppuccin Mocha,light:Catppuccin Latte"
+
+# ── Window & transparency ─────────────────────────────
+background-opacity = 0.8
+background-blur = false
+window-padding-x = 12
+window-padding-y = 12
+window-padding-balance = true
+macos-titlebar-style = tabs
+# Tiling-friendly alternative — max space, no chrome:
+# macos-titlebar-style = hidden
+
+# ── macOS keyboard (important for tmux/Neovim) ────────
+# Makes Option send Alt/Meta so Alt-based bindings actually work.
+macos-option-as-alt = true
+
+# ── Cursor ────────────────────────────────────────────
+cursor-style = block
+cursor-style-blink = false
+
+# ── Shell integration (zsh auto-detected) ─────────────
+shell-integration = detect
+shell-integration-features = cursor,sudo,title
+
+# ── Clipboard ─────────────────────────────────────────
+# Lets Neovim/tmux yank to the system clipboard over OSC 52.
+clipboard-write = allow
+
+# ── Misc ──────────────────────────────────────────────
+mouse-hide-while-typing = true
+
+# Optional drop-down terminal toggled with Cmd+` (needs Accessibility perms):
+# keybind = global:cmd+grave=toggle_quick_terminal
