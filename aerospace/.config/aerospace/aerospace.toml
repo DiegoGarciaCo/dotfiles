@@ -2,7 +2,7 @@ after-startup-command = ['exec-and-forget sketchybar']
 
 exec-on-workspace-change = [
   'exec-and-forget sketchybar --trigger aerospace_workspace_change FOCUSED_WORKSPACE=$AEROSPACE_FOCUSED_WORKSPACE',
-  'exec-and-forget borders active_color=0xffe1e3e4 inactive_color=0xff494d64 width=0'
+  'exec-and-forget borders active_color=0xffe1e3e4 inactive_color=0xff494d64 width=0',
 ]
 
 start-at-login = true
@@ -90,6 +90,7 @@ alt-w = 'exec-and-forget open -a /Applications/WezTerm.app'
 alt-f = 'exec-and-forget open -a /System/Library/CoreServices/Finder.app'
 alt-e = 'exec-and-forget open -a "/Applications/Final Cut Pro.app"'
 alt-z = 'exec-and-forget open -a /Applications/Zen.app'
+alt-enter = 'exec-and-forget open -na Ghostty'
 
 # Close window (added)
 alt-shift-q = 'close'
